@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "cdp.kick-platform",
+      "provider": "kick",
+      "version": "0.1.0",
+      "minimumHostVersion": "0.3.2",
+      "title": "Kick",
+      "description": "Manage your Kick stream and community with the original workspace layout.",
+      "panels": [
+        "overview",
+        "metadata",
+        "community"
+      ]
+    },
+    {
+      "id": "cdp.kick-platform",
+      "provider": "kick",
+      "version": "0.1.1",
+      "minimumHostVersion": "0.3.2",
+      "title": "Kick community workspace",
+      "description": "Keep your live chat and activity at the top, with channel status and stream details below.",
+      "panels": [
+        "community",
+        "overview",
+        "metadata"
+      ]
+    },
+    {
+      "id": "cdp.youtube-platform",
+      "provider": "youtube",
+      "version": "0.1.0",
+      "minimumHostVersion": "0.3.2",
+      "title": "YouTube",
+      "description": "Manage your YouTube broadcasts and live chat.",
+      "panels": [
+        "overview",
+        "broadcast",
+        "upcoming",
+        "chat"
+      ]
+    },
+    {
+      "id": "cdp.youtube-platform",
+      "provider": "youtube",
+      "version": "0.1.1",
+      "minimumHostVersion": "0.3.2",
+      "title": "YouTube chat workspace",
+      "description": "Put the selected broadcast chat first, with channel and stream controls below.",
+      "panels": [
+        "chat",
+        "overview",
+        "broadcast",
+        "upcoming"
+      ]
+    },
+    {
+      "id": "cdp.kick-platform",
+      "provider": "kick",
+      "version": "0.1.2",
+      "minimumHostVersion": "0.3.2",
+      "title": "Kick community workspace",
+      "description": "Compact, chat-first Kick workspace with recent messages in reading order.",
+      "panels": [
+        "community",
+        "overview",
+        "metadata"
+      ],
+      "chatView": {
+        "density": "compact",
+        "order": "oldest-first",
+        "maxMessages": 60,
+        "showAvatars": true,
+        "showTimestamps": true
+      }
+    },
+    {
+      "id": "cdp.youtube-platform",
+      "provider": "youtube",
+      "version": "0.1.2",
+      "minimumHostVersion": "0.3.2",
+      "title": "YouTube chat workspace",
+      "description": "Compact, chat-first YouTube workspace with recent messages in reading order.",
+      "panels": [
+        "chat",
+        "overview",
+        "broadcast",
+        "upcoming"
+      ],
+      "chatView": {
+        "density": "compact",
+        "order": "oldest-first",
+        "maxMessages": 60,
+        "showAvatars": true,
+        "showTimestamps": true
+      }
+    }
+  ]
+}
