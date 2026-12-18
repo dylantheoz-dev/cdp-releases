@@ -1,0 +1,6 @@
+# Exclude delivery files from source archives without changing their raw URLs.
+/marketplace export-ignore
+/marketplace-test export-ignore
+/marketplace-platforms export-ignore
+/marketplace-social export-ignore
+/.gitattributes export-ignore
